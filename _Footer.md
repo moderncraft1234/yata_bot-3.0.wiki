@@ -1,1 +1,1 @@
-#**welcome to yata_bot wiki go post shit**
+**welcome to yata_bot wiki go post shit**
